@@ -1,0 +1,38 @@
+start Thu Dec 10 19:13:09 IST 2026
+phase3 rep 1/5 order=['ours', 'turbo'] same_dist=True undo_deleted_ok=True checksum ours=None turbo=None | B1 3760/3759 B2 10/247 B3 10/249 B4 3341/3779 B5 21/248 B6 17/239
+phase3 rep 2/5 order=['turbo', 'ours'] same_dist=True undo_deleted_ok=True checksum ours=None turbo=None | B1 3322/3720 B2 10/241 B3 10/244 B4 3276/3788 B5 22/236 B6 17/207
+phase3 rep 3/5 order=['ours', 'turbo'] same_dist=True undo_deleted_ok=True checksum ours=None turbo=None | B1 3311/4652 B2 9/298 B3 10/313 B4 4238/4554 B5 26/308 B6 21/298
+phase3 rep 4/5 order=['turbo', 'ours'] same_dist=True undo_deleted_ok=True checksum ours=None turbo=None | B1 5213/4460 B2 15/312 B3 13/276 B4 4462/4086 B5 24/197 B6 20/231
+phase3 rep 5/5 order=['ours', 'turbo'] same_dist=True undo_deleted_ok=True checksum ours=None turbo=None | B1 4438/4566 B2 23/394 B3 44/282 B4 4894/4766 B5 21/320 B6 18/258
+chain10 rep 1/5 order=['ours', 'turbo'] same_dist=True undo_deleted_ok=True checksum ours=True turbo=True | B1 14987/14822 B2 35/394 B3 33/361 B4 14101/13855 B5 57/427 B6 33/343
+chain10 rep 2/5 order=['turbo', 'ours'] same_dist=True undo_deleted_ok=True checksum ours=True turbo=True | B1 12673/13711 B2 28/363 B3 31/329 B4 12907/14024 B5 57/418 B6 35/348
+chain10 rep 3/5 order=['ours', 'turbo'] same_dist=True undo_deleted_ok=True checksum ours=True turbo=True | B1 12682/14253 B2 30/358 B3 28/336 B4 13753/14576 B5 68/426 B6 40/350
+chain10 rep 4/5 order=['turbo', 'ours'] same_dist=True undo_deleted_ok=True checksum ours=True turbo=True | B1 12638/14560 B2 28/373 B3 27/352 B4 12408/14216 B5 62/461 B6 37/354
+chain10 rep 5/5 order=['ours', 'turbo'] same_dist=True undo_deleted_ok=True checksum ours=True turbo=True | B1 12858/13854 B2 26/363 B3 27/352 B4 12600/14863 B5 54/413 B6 35/371
+wide20 rep 1/5 order=['ours', 'turbo'] same_dist=True undo_deleted_ok=True checksum ours=True turbo=True | B1 6436/7072 B2 58/545 B3 51/561 B4 2403/3188 B5 57/646 B6 54/532
+wide20 rep 2/5 order=['turbo', 'ours'] same_dist=True undo_deleted_ok=True checksum ours=True turbo=True | B1 5967/7323 B2 47/560 B3 49/518 B4 2498/3134 B5 61/595 B6 62/524
+wide20 rep 3/5 order=['ours', 'turbo'] same_dist=True undo_deleted_ok=True checksum ours=True turbo=True | B1 7732/10735 B2 64/904 B3 69/808 B4 2998/4481 B5 105/689 B6 45/637
+wide20 rep 4/5 order=['turbo', 'ours'] same_dist=True undo_deleted_ok=True checksum ours=True turbo=True | B1 5944/7952 B2 46/547 B3 47/553 B4 2526/3151 B5 64/608 B6 56/520
+wide20 rep 5/5 order=['ours', 'turbo'] same_dist=True undo_deleted_ok=True checksum ours=True turbo=True | B1 5870/7080 B2 54/554 B3 48/548 B4 2461/3126 B5 58/633 B6 54/531
+uneven20 rep 1/5 order=['ours', 'turbo'] same_dist=True undo_deleted_ok=True checksum ours=True turbo=True | B1 14008/16943 B2 48/564 B3 48/538 B4 13026/14292 B5 107/595 B6 63/529
+uneven20 rep 2/5 order=['turbo', 'ours'] same_dist=True undo_deleted_ok=True checksum ours=True turbo=True | B1 14311/15356 B2 59/532 B3 59/550 B4 14844/15042 B5 86/648 B6 66/539
+uneven20 rep 3/5 order=['ours', 'turbo'] same_dist=True undo_deleted_ok=True checksum ours=True turbo=True | B1 15776/20470 B2 65/574 B3 52/536 B4 14707/14986 B5 82/669 B6 57/600
+uneven20 rep 4/5 order=['turbo', 'ours'] same_dist=True undo_deleted_ok=True checksum ours=True turbo=True | B1 16076/22454 B2 68/680 B3 65/651 B4 13145/19663 B5 75/790 B6 55/672
+uneven20 rep 5/5 order=['ours', 'turbo'] same_dist=True undo_deleted_ok=True checksum ours=True turbo=True | B1 13226/14895 B2 48/548 B3 49/538 B4 12559/16310 B5 82/752 B6 58/679
+layered30 rep 1/5 order=['ours', 'turbo'] same_dist=True undo_deleted_ok=True checksum ours=True turbo=True | B1 11438/13568 B2 90/802 B3 89/854 B4 9630/12339 B5 148/974 B6 119/834
+layered30 rep 2/5 order=['turbo', 'ours'] same_dist=True undo_deleted_ok=True checksum ours=True turbo=True | B1 11094/13793 B2 72/891 B3 76/849 B4 7842/11956 B5 101/777 B6 80/873
+layered30 rep 3/5 order=['ours', 'turbo'] same_dist=True undo_deleted_ok=True checksum ours=True turbo=True | B1 8652/10655 B2 67/719 B3 66/696 B4 7293/8940 B5 108/726 B6 76/684
+layered30 rep 4/5 order=['turbo', 'ours'] same_dist=True undo_deleted_ok=True checksum ours=True turbo=True | B1 9493/10578 B2 66/703 B3 65/699 B4 7793/9893 B5 138/887 B6 114/2059
+layered30 rep 5/5 order=['ours', 'turbo'] same_dist=True undo_deleted_ok=True checksum ours=True turbo=True | B1 8898/11495 B2 70/612 B3 71/718 B4 7864/9270 B5 140/722 B6 101/677
+layered100 rep 1/3 order=['ours', 'turbo'] same_dist=True undo_deleted_ok=True checksum ours=True turbo=True | B1 25198/31956 B2 261/2036 B3 239/2019 B4 22080/29122 B5 471/2205 B6 333/2250
+layered100 rep 2/3 order=['turbo', 'ours'] same_dist=True undo_deleted_ok=True checksum ours=True turbo=True | B1 27912/32219 B2 405/2168 B3 238/1971 B4 23447/28811 B5 555/2227 B6 409/2125
+layered100 rep 3/3 order=['ours', 'turbo'] same_dist=True undo_deleted_ok=True checksum ours=True turbo=True | B1 27208/33042 B2 220/1877 B3 218/1762 B4 22493/24842 B5 425/2084 B6 334/1845
+
+median ms (ours / turbo = ratio) and tasks run (ours/turbo)
+phase3      B1_full: 3760/4460=0.84 ran [3]/[3]  B2_noop: 10/298=0.03 ran [0]/[0]  B3_touch: 10/276=0.04 ran [0]/[0]  B4_change: 4238/4086=1.04 ran [3]/[3]  B5_undo: 22/248=0.09 ran [0]/[0]  B6_dist_deleted: 18/239=0.08 ran [0]/[0]
+chain10     B1_full: 12682/14253=0.89 ran [11]/[11]  B2_noop: 28/363=0.08 ran [0]/[0]  B3_touch: 28/352=0.08 ran [0]/[0]  B4_change: 12907/14216=0.91 ran [11]/[11]  B5_undo: 57/426=0.13 ran [0]/[0]  B6_dist_deleted: 35/350=0.10 ran [0]/[0]
+wide20      B1_full: 5967/7323=0.81 ran [21]/[21]  B2_noop: 54/554=0.10 ran [0]/[0]  B3_touch: 49/553=0.09 ran [0]/[0]  B4_change: 2498/3151=0.79 ran [2]/[2]  B5_undo: 61/633=0.10 ran [0]/[0]  B6_dist_deleted: 54/531=0.10 ran [0]/[0]
+uneven20    B1_full: 14311/16943=0.84 ran [21]/[21]  B2_noop: 59/564=0.10 ran [0]/[0]  B3_touch: 52/538=0.10 ran [0]/[0]  B4_change: 13145/15042=0.87 ran [11]/[11]  B5_undo: 82/669=0.12 ran [0]/[0]  B6_dist_deleted: 58/600=0.10 ran [0]/[0]
+layered30   B1_full: 9493/11495=0.83 ran [31]/[31]  B2_noop: 70/719=0.10 ran [0]/[0]  B3_touch: 71/718=0.10 ran [0]/[0]  B4_change: 7842/9893=0.79 ran [12]/[12]  B5_undo: 138/777=0.18 ran [0]/[0]  B6_dist_deleted: 101/834=0.12 ran [0]/[0]
+layered100  B1_full: 27208/32219=0.84 ran [101]/[101]  B2_noop: 261/2036=0.13 ran [0]/[0]  B3_touch: 238/1971=0.12 ran [0]/[0]  B4_change: 22493/28811=0.78 ran [65]/[65]  B5_undo: 471/2205=0.21 ran [0]/[0]  B6_dist_deleted: 334/2125=0.16 ran [0]/[0]
+end Thu Dec 10 19:36:31 IST 2026 exit=0

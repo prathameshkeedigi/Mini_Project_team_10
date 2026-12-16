@@ -1,0 +1,14 @@
+start Thu Dec 10 19:41:21 IST 2026
+19:42:01 layered30 rep 1/5 order=['ours', 'turbo'] same_dist=True undo_deleted_ok=True checksum ours=True turbo=True | B1 8941/10637 B2 68/689 B3 68/666 B4 8156/8733 B5 112/712 B6 82/675
+19:42:40 layered30 rep 2/5 order=['turbo', 'ours'] same_dist=True undo_deleted_ok=True checksum ours=True turbo=True | B1 8558/10569 B2 68/685 B3 70/665 B4 7559/8857 B5 100/728 B6 79/694
+19:43:19 layered30 rep 3/5 order=['ours', 'turbo'] same_dist=True undo_deleted_ok=True checksum ours=True turbo=True | B1 8478/10438 B2 70/704 B3 98/664 B4 7399/8743 B5 102/755 B6 76/661
+19:43:58 layered30 rep 4/5 order=['turbo', 'ours'] same_dist=True undo_deleted_ok=True checksum ours=True turbo=True | B1 8608/10539 B2 67/697 B3 66/662 B4 7761/9054 B5 103/798 B6 88/711
+19:44:37 layered30 rep 5/5 order=['ours', 'turbo'] same_dist=True undo_deleted_ok=True checksum ours=True turbo=True | B1 9012/10430 B2 69/718 B3 68/688 B4 7452/8775 B5 130/770 B6 74/678
+19:46:23 layered100 rep 1/3 order=['ours', 'turbo'] same_dist=True undo_deleted_ok=True checksum ours=True turbo=True | B1 24136/27983 B2 236/1900 B3 219/1909 B4 19296/24515 B5 366/2020 B6 229/1844
+19:48:09 layered100 rep 2/3 order=['turbo', 'ours'] same_dist=True undo_deleted_ok=True checksum ours=True turbo=True | B1 24261/28182 B2 238/1861 B3 241/1852 B4 18863/24305 B5 375/2003 B6 238/1836
+19:49:54 layered100 rep 3/3 order=['ours', 'turbo'] same_dist=True undo_deleted_ok=True checksum ours=True turbo=True | B1 23823/28752 B2 236/1908 B3 222/1802 B4 18955/24259 B5 361/2032 B6 235/1910
+19:49:54 
+19:49:54 median ms (ours / turbo = ratio) and tasks run (ours/turbo)
+19:49:54 layered30   B1_full: 8608/10539=0.82 ran [31]/[31]  B2_noop: 68/697=0.10 ran [0]/[0]  B3_touch: 68/665=0.10 ran [0]/[0]  B4_change: 7559/8775=0.86 ran [12]/[12]  B5_undo: 103/755=0.14 ran [0]/[0]  B6_dist_deleted: 79/678=0.12 ran [0]/[0]
+19:49:55 layered100  B1_full: 24136/28182=0.86 ran [101]/[101]  B2_noop: 236/1900=0.12 ran [0]/[0]  B3_touch: 222/1852=0.12 ran [0]/[0]  B4_change: 18955/24305=0.78 ran [65]/[65]  B5_undo: 366/2020=0.18 ran [0]/[0]  B6_dist_deleted: 235/1844=0.13 ran [0]/[0]
+end Thu Dec 10 19:49:55 IST 2026
